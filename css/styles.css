@@ -394,6 +394,16 @@ li {
   background: var(--color-accent-green);
 }
 
+.skill-groups {
+  display: grid;
+  gap: 2rem;
+}
+
+.skill-group h3 {
+  font-size: clamp(1.35rem, 3vw, 1.8rem);
+  line-height: 1.2;
+}
+
 .skill-list {
   display: flex;
   flex-wrap: wrap;
@@ -466,6 +476,12 @@ li {
   padding: 1rem;
   align-content: space-between;
   text-decoration: none;
+}
+
+.contact-intro {
+  max-width: 60ch;
+  margin-bottom: 2rem;
+  font-size: 1.08rem;
 }
 
 .contact-card:nth-child(1) {
